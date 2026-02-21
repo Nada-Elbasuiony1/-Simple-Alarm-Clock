@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Simple Alarm</title>
+        <link rel="icon" href="data:;base64,iVBORw0KGgo=">
+        <!-- style link -->
+         <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <div class="container">
+            <div class="img">
+                <img src="./files/clock.svg" alt="clock image">
+            </div>
+            <h1 id="clock"></h1>
+            <div id="btns-select">
+          
+                 <select id="hours" name="Hour">
+                     <option value="">Hour</option>
+                 </select>
+                 <select id="minutes" name="Minute">
+                    <option value="">Minute</option>
+                 </select> 
+                  <select id="ampm">
+                    <option>AM</option>
+                    <option>PM</option>
+                </select>
+
+
+            </div>
+            <button type="submit" id="btn-set">Set Alarm</button>
+            <audio id="alarm-sound" src="./files/ringtone.mp3" preload="auto"></audio>
+
+        </div>
+        <!-- js external file -->
+         <script src="main.js"></script>
+    </body>
+</html>
